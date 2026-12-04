@@ -12,28 +12,28 @@ MLsys Engineer passionate about using AI to build everything — from inference 
 ### Open Source Contributions
 
 <!-- START_SECTION:summary -->
-> **78** authored/co-authored commits and **61** merged PRs across **29** external projects (1598.2k+ combined stars) · **23** open PRs in review
+> **79** authored/co-authored commits and **62** merged PRs across **29** external projects (1599.5k+ combined stars) · **22** open PRs in review
 <!-- END_SECTION:summary -->
 
 <!-- START_SECTION:contributions -->
 | Repository | Stars | Authored / Co-authored Commits | Merged PRs | PR Links |
 |:-----------|------:|:----------------:|:----------:|:---------|
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395.6k | [2](https://github.com/openclaw/openclaw/commits/main?author=Lidang-Jiang) | 2 | [#56720](https://github.com/openclaw/openclaw/pull/56720), [#66285](https://github.com/openclaw/openclaw/pull/66285) |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 315.5k | [14](https://github.com/affaan-m/ECC/commits/main?author=Lidang-Jiang) | 5 | [View all](#merged-prs-affaan-m-ecc) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267.9k | [1](https://github.com/NousResearch/hermes-agent/commits/main?author=Lidang-Jiang) | 0 | — |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316.1k | [14](https://github.com/affaan-m/ECC/commits/main?author=Lidang-Jiang) | 5 | [View all](#merged-prs-affaan-m-ecc) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268.2k | [1](https://github.com/NousResearch/hermes-agent/commits/main?author=Lidang-Jiang) | 0 | — |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | 169.6k | [1](https://github.com/huggingface/transformers/commits/main?author=Lidang-Jiang) | 1 | [#45045](https://github.com/huggingface/transformers/pull/45045) |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 129.2k | [7](https://github.com/kubernetes/kubernetes/commits/master?author=Lidang-Jiang) | 3 | [#138082](https://github.com/kubernetes/kubernetes/pull/138082), [#138077](https://github.com/kubernetes/kubernetes/pull/138077), [#138080](https://github.com/kubernetes/kubernetes/pull/138080) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98.1k | [1](https://github.com/vllm-project/vllm/commits/main?author=Lidang-Jiang) | 1 | [#38099](https://github.com/vllm-project/vllm/pull/38099) |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39.3k | [2](https://github.com/sgl-project/sglang/commits/main?author=Lidang-Jiang) | 2 | [#21400](https://github.com/sgl-project/sglang/pull/21400), [#21399](https://github.com/sgl-project/sglang/pull/21399) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98.2k | [1](https://github.com/vllm-project/vllm/commits/main?author=Lidang-Jiang) | 1 | [#38099](https://github.com/vllm-project/vllm/pull/38099) |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39.4k | [2](https://github.com/sgl-project/sglang/commits/main?author=Lidang-Jiang) | 2 | [#21400](https://github.com/sgl-project/sglang/pull/21400), [#21399](https://github.com/sgl-project/sglang/pull/21399) |
 | [docker/compose](https://github.com/docker/compose) | 39.2k | [2](https://github.com/docker/compose/commits/main?author=Lidang-Jiang) | 1 | [#13684](https://github.com/docker/compose/pull/13684) |
-| [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30.3k | [6](https://github.com/Genesis-Embodied-AI/genesis-world/commits/main?author=Lidang-Jiang) | 6 | [View all](#merged-prs-genesis-embodied-ai-genesis-world) |
+| [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30.4k | [6](https://github.com/Genesis-Embodied-AI/genesis-world/commits/main?author=Lidang-Jiang) | 6 | [View all](#merged-prs-genesis-embodied-ai-genesis-world) |
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | 21.2k | [1](https://github.com/modelscope/FunASR/commits/main?author=Lidang-Jiang) | 1 | [#2840](https://github.com/modelscope/FunASR/pull/2840) |
 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12.9k | [1](https://github.com/Farama-Foundation/Gymnasium/commits/main?author=Lidang-Jiang) | 1 | [#1553](https://github.com/Farama-Foundation/Gymnasium/pull/1553) |
-| [thu-ml/tianshou](https://github.com/thu-ml/tianshou) | 11.1k | [1](https://github.com/thu-ml/tianshou/commits/master?author=Lidang-Jiang) | 1 | [#1296](https://github.com/thu-ml/tianshou/pull/1296) |
+| [thu-ml/tianshou](https://github.com/thu-ml/tianshou) | 11.1k | [2](https://github.com/thu-ml/tianshou/commits/master?author=Lidang-Jiang) | 2 | [#1293](https://github.com/thu-ml/tianshou/pull/1293), [#1296](https://github.com/thu-ml/tianshou/pull/1296) |
 | [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | 10.2k | [1](https://github.com/OpenRLHF/OpenRLHF/commits/main?author=Lidang-Jiang) | 1 | [#1212](https://github.com/OpenRLHF/OpenRLHF/pull/1212) |
 | [apify/crawlee-python](https://github.com/apify/crawlee-python) | 9.7k | [1](https://github.com/apify/crawlee-python/commits/master?author=Lidang-Jiang) | 1 | [#1835](https://github.com/apify/crawlee-python/pull/1835) |
 | [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) | 8.1k | [5](#authored-commits-vllm-project-vllm-omni) | 4 | [View all](#merged-prs-vllm-project-vllm-omni) |
-| [open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib) | 6.4k | [3](https://github.com/open-edge-platform/anomalib/commits/main?author=Lidang-Jiang) | 3 | [#3509](https://github.com/open-edge-platform/anomalib/pull/3509), [#3508](https://github.com/open-edge-platform/anomalib/pull/3508), [#3512](https://github.com/open-edge-platform/anomalib/pull/3512) |
+| [open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib) | 6.5k | [3](https://github.com/open-edge-platform/anomalib/commits/main?author=Lidang-Jiang) | 3 | [#3509](https://github.com/open-edge-platform/anomalib/pull/3509), [#3508](https://github.com/open-edge-platform/anomalib/pull/3508), [#3512](https://github.com/open-edge-platform/anomalib/pull/3512) |
 | [rllm-org/rllm](https://github.com/rllm-org/rllm) | 5.9k | [2](https://github.com/rllm-org/rllm/commits/main?author=Lidang-Jiang) | 1 | [#480](https://github.com/rllm-org/rllm/pull/480) |
 | [pytorch/executorch](https://github.com/pytorch/executorch) | 5.2k | [3](https://github.com/pytorch/executorch/commits/main?author=Lidang-Jiang) | 3 | [#18700](https://github.com/pytorch/executorch/pull/18700), [#18703](https://github.com/pytorch/executorch/pull/18703), [#18701](https://github.com/pytorch/executorch/pull/18701) |
 | [Lightning-AI/LitServe](https://github.com/Lightning-AI/LitServe) | 4k | [2](https://github.com/Lightning-AI/LitServe/commits/main?author=Lidang-Jiang) | 2 | [#673](https://github.com/Lightning-AI/LitServe/pull/673), [#674](https://github.com/Lightning-AI/LitServe/pull/674) |
@@ -43,8 +43,8 @@ MLsys Engineer passionate about using AI to build everything — from inference 
 | [pytorch/ao](https://github.com/pytorch/ao) | 3k | [1](https://github.com/pytorch/ao/commits/main?author=Lidang-Jiang) | 1 | [#4242](https://github.com/pytorch/ao/pull/4242) |
 | [Comfy-Org/ComfyUI_frontend](https://github.com/Comfy-Org/ComfyUI_frontend) | 2.1k | [1](#authored-commits-comfy-org-comfyui-frontend) | 0 | — |
 | [FreeOpcUa/opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) | 1.5k | [4](https://github.com/FreeOpcUa/opcua-asyncio/commits/master?author=Lidang-Jiang) | 4 | [View all](#merged-prs-freeopcua-opcua-asyncio) |
-| [ros2/rclcpp](https://github.com/ros2/rclcpp) | 830 | [1](https://github.com/ros2/rclcpp/commits/jazzy?author=Lidang-Jiang) | 1 | [#3139](https://github.com/ros2/rclcpp/pull/3139) |
-| [baidu/vLLM-Kunlun](https://github.com/baidu/vLLM-Kunlun) | 492 | [8](#authored-commits-baidu-vllm-kunlun) | 9 | [View all](#merged-prs-baidu-vllm-kunlun) |
+| [ros2/rclcpp](https://github.com/ros2/rclcpp) | 831 | [1](https://github.com/ros2/rclcpp/commits/jazzy?author=Lidang-Jiang) | 1 | [#3139](https://github.com/ros2/rclcpp/pull/3139) |
+| [baidu/vLLM-Kunlun](https://github.com/baidu/vLLM-Kunlun) | 493 | [8](#authored-commits-baidu-vllm-kunlun) | 9 | [View all](#merged-prs-baidu-vllm-kunlun) |
 | [ros2/launch](https://github.com/ros2/launch) | 156 | [1](https://github.com/ros2/launch/commits/rolling?author=Lidang-Jiang) | 1 | [#969](https://github.com/ros2/launch/pull/969) |
 | [ros2/launch_ros](https://github.com/ros2/launch_ros) | 84 | [1](https://github.com/ros2/launch_ros/commits/rolling?author=Lidang-Jiang) | 1 | [#538](https://github.com/ros2/launch_ros/pull/538) |
 <!-- END_SECTION:contributions -->
