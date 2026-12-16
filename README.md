@@ -12,18 +12,18 @@ MLsys Engineer passionate about using AI to build everything — from inference 
 ### Open Source Contributions
 
 <!-- START_SECTION:summary -->
-> **80** authored/co-authored commits and **63** merged PRs across **30** external projects (1613.2k+ combined stars) · **22** open PRs in review
+> **80** authored/co-authored commits and **63** merged PRs across **30** external projects (1614.1k+ combined stars) · **22** open PRs in review
 <!-- END_SECTION:summary -->
 
 <!-- START_SECTION:contributions -->
 | Repository | Stars | Authored / Co-authored Commits | Merged PRs | PR Links |
 |:-----------|------:|:----------------:|:----------:|:---------|
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396.3k | [2](https://github.com/openclaw/openclaw/commits/main?author=Lidang-Jiang) | 2 | [#56720](https://github.com/openclaw/openclaw/pull/56720), [#66285](https://github.com/openclaw/openclaw/pull/66285) |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323.5k | [14](https://github.com/affaan-m/ECC/commits/main?author=Lidang-Jiang) | 5 | [View all](#merged-prs-affaan-m-ecc) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 273.1k | [1](https://github.com/NousResearch/hermes-agent/commits/main?author=Lidang-Jiang) | 0 | — |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323.8k | [14](https://github.com/affaan-m/ECC/commits/main?author=Lidang-Jiang) | 5 | [View all](#merged-prs-affaan-m-ecc) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 273.5k | [1](https://github.com/NousResearch/hermes-agent/commits/main?author=Lidang-Jiang) | 0 | — |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | 169.9k | [1](https://github.com/huggingface/transformers/commits/main?author=Lidang-Jiang) | 1 | [#45045](https://github.com/huggingface/transformers/pull/45045) |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127.7k | [7](https://github.com/kubernetes/kubernetes/commits/master?author=Lidang-Jiang) | 3 | [#138082](https://github.com/kubernetes/kubernetes/pull/138082), [#138077](https://github.com/kubernetes/kubernetes/pull/138077), [#138080](https://github.com/kubernetes/kubernetes/pull/138080) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98.9k | [1](https://github.com/vllm-project/vllm/commits/main?author=Lidang-Jiang) | 1 | [#38099](https://github.com/vllm-project/vllm/pull/38099) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99k | [1](https://github.com/vllm-project/vllm/commits/main?author=Lidang-Jiang) | 1 | [#38099](https://github.com/vllm-project/vllm/pull/38099) |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39.9k | [2](https://github.com/sgl-project/sglang/commits/main?author=Lidang-Jiang) | 2 | [#21400](https://github.com/sgl-project/sglang/pull/21400), [#21399](https://github.com/sgl-project/sglang/pull/21399) |
 | [docker/compose](https://github.com/docker/compose) | 39.3k | [2](https://github.com/docker/compose/commits/main?author=Lidang-Jiang) | 1 | [#13684](https://github.com/docker/compose/pull/13684) |
 | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30.4k | [6](https://github.com/Genesis-Embodied-AI/genesis-world/commits/main?author=Lidang-Jiang) | 6 | [View all](#merged-prs-genesis-embodied-ai-genesis-world) |
@@ -34,7 +34,7 @@ MLsys Engineer passionate about using AI to build everything — from inference 
 | [apify/crawlee-python](https://github.com/apify/crawlee-python) | 9.7k | [1](https://github.com/apify/crawlee-python/commits/master?author=Lidang-Jiang) | 1 | [#1835](https://github.com/apify/crawlee-python/pull/1835) |
 | [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) | 8.4k | [5](#authored-commits-vllm-project-vllm-omni) | 4 | [View all](#merged-prs-vllm-project-vllm-omni) |
 | [open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib) | 6.5k | [3](https://github.com/open-edge-platform/anomalib/commits/main?author=Lidang-Jiang) | 3 | [#3509](https://github.com/open-edge-platform/anomalib/pull/3509), [#3508](https://github.com/open-edge-platform/anomalib/pull/3508), [#3512](https://github.com/open-edge-platform/anomalib/pull/3512) |
-| [rllm-org/rllm](https://github.com/rllm-org/rllm) | 5.9k | [2](https://github.com/rllm-org/rllm/commits/main?author=Lidang-Jiang) | 1 | [#480](https://github.com/rllm-org/rllm/pull/480) |
+| [rllm-org/rllm](https://github.com/rllm-org/rllm) | 6k | [2](https://github.com/rllm-org/rllm/commits/main?author=Lidang-Jiang) | 1 | [#480](https://github.com/rllm-org/rllm/pull/480) |
 | [pytorch/executorch](https://github.com/pytorch/executorch) | 5.2k | [3](https://github.com/pytorch/executorch/commits/main?author=Lidang-Jiang) | 3 | [#18700](https://github.com/pytorch/executorch/pull/18700), [#18703](https://github.com/pytorch/executorch/pull/18703), [#18701](https://github.com/pytorch/executorch/pull/18701) |
 | [Lightning-AI/LitServe](https://github.com/Lightning-AI/LitServe) | 4k | [2](https://github.com/Lightning-AI/LitServe/commits/main?author=Lidang-Jiang) | 2 | [#673](https://github.com/Lightning-AI/LitServe/pull/673), [#674](https://github.com/Lightning-AI/LitServe/pull/674) |
 | [pytorch/rl](https://github.com/pytorch/rl) | 3.7k | [1](https://github.com/pytorch/rl/commits/main?author=Lidang-Jiang) | 1 | [#3593](https://github.com/pytorch/rl/pull/3593) |
