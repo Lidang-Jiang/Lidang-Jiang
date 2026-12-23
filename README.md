@@ -12,20 +12,20 @@ MLsys Engineer passionate about using AI to build everything — from inference 
 ### Open Source Contributions
 
 <!-- START_SECTION:summary -->
-> **80** authored/co-authored commits and **63** merged PRs across **30** external projects (1621.7k+ combined stars) · **21** open PRs in review
+> **80** authored/co-authored commits and **63** merged PRs across **30** external projects (1622k+ combined stars) · **21** open PRs in review
 <!-- END_SECTION:summary -->
 
 <!-- START_SECTION:contributions -->
 | Repository | Stars | Authored / Co-authored Commits | Merged PRs | PR Links |
 |:-----------|------:|:----------------:|:----------:|:---------|
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396.7k | [2](https://github.com/openclaw/openclaw/commits/main?author=Lidang-Jiang) | 2 | [#56720](https://github.com/openclaw/openclaw/pull/56720), [#66285](https://github.com/openclaw/openclaw/pull/66285) |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 327.2k | [14](https://github.com/affaan-m/ECC/commits/main?author=Lidang-Jiang) | 5 | [View all](#merged-prs-affaan-m-ecc) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275.6k | [1](https://github.com/NousResearch/hermes-agent/commits/main?author=Lidang-Jiang) | 0 | — |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 327.5k | [14](https://github.com/affaan-m/ECC/commits/main?author=Lidang-Jiang) | 5 | [View all](#merged-prs-affaan-m-ecc) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275.7k | [1](https://github.com/NousResearch/hermes-agent/commits/main?author=Lidang-Jiang) | 0 | — |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170.2k | [1](https://github.com/huggingface/transformers/commits/main?author=Lidang-Jiang) | 1 | [#45045](https://github.com/huggingface/transformers/pull/45045) |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127.9k | [7](https://github.com/kubernetes/kubernetes/commits/master?author=Lidang-Jiang) | 3 | [#138082](https://github.com/kubernetes/kubernetes/pull/138082), [#138077](https://github.com/kubernetes/kubernetes/pull/138077), [#138080](https://github.com/kubernetes/kubernetes/pull/138080) |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127.8k | [7](https://github.com/kubernetes/kubernetes/commits/master?author=Lidang-Jiang) | 3 | [#138082](https://github.com/kubernetes/kubernetes/pull/138082), [#138077](https://github.com/kubernetes/kubernetes/pull/138077), [#138080](https://github.com/kubernetes/kubernetes/pull/138080) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99.4k | [1](https://github.com/vllm-project/vllm/commits/main?author=Lidang-Jiang) | 1 | [#38099](https://github.com/vllm-project/vllm/pull/38099) |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | 40.1k | [2](https://github.com/sgl-project/sglang/commits/main?author=Lidang-Jiang) | 2 | [#21400](https://github.com/sgl-project/sglang/pull/21400), [#21399](https://github.com/sgl-project/sglang/pull/21399) |
-| [docker/compose](https://github.com/docker/compose) | 39.5k | [2](https://github.com/docker/compose/commits/main?author=Lidang-Jiang) | 1 | [#13684](https://github.com/docker/compose/pull/13684) |
+| [docker/compose](https://github.com/docker/compose) | 39.4k | [2](https://github.com/docker/compose/commits/main?author=Lidang-Jiang) | 1 | [#13684](https://github.com/docker/compose/pull/13684) |
 | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30.5k | [6](https://github.com/Genesis-Embodied-AI/genesis-world/commits/main?author=Lidang-Jiang) | 6 | [View all](#merged-prs-genesis-embodied-ai-genesis-world) |
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | 21.4k | [1](https://github.com/modelscope/FunASR/commits/main?author=Lidang-Jiang) | 1 | [#2840](https://github.com/modelscope/FunASR/pull/2840) |
 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12.9k | [1](https://github.com/Farama-Foundation/Gymnasium/commits/main?author=Lidang-Jiang) | 1 | [#1553](https://github.com/Farama-Foundation/Gymnasium/pull/1553) |
